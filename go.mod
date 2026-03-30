@@ -1,3 +1,3 @@
-module github.com/rdisruptorpost/wuffspng-go
+module github.com/villainsquad/wuffspng-go
 
 go 1.22

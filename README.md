@@ -1,10 +1,6 @@
 # wuffspng-go
 
-A fast PNG decoder for Go, powered by the [Wuffs](https://github.com/google/wuffs) library via CGO.
-
-## Why?
-
-The standard library `image/png` is pure Go and prioritizes correctness and portability. This package uses Wuffs — a memory-safe C library designed for high-throughput image decoding — to provide significantly faster PNG decoding when CGO is available.
+A simple wuffspng decode implementation in Go via CGO.
 
 ## Requirements
 
@@ -15,7 +11,7 @@ The standard library `image/png` is pure Go and prioritizes correctness and port
 ## Install
 
 ```bash
-go get github.com/rdisruptorpost/wuffspng-go
+go get github.com/villainsquad/wuffspng-go
 ```
 
 ## Usage
@@ -27,7 +23,7 @@ import (
 	"fmt"
 	"os"
 
-	wuffspng "github.com/rdisruptorpost/wuffspng-go"
+	wuffspng "github.com/villainsquad/wuffspng-go"
 )
 
 func main() {
